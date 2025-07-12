@@ -1,4 +1,4 @@
 ## OS for Raspberry Pi 5
 
-Raspberry Pi OS  
-Diet Pi  
+1. [Raspberry Pi OS](https://github.com/leonkasovan/raspberry/wiki/Diet-Pi-OS)  
+2. [Diet Pi OS](https://github.com/leonkasovan/raspberry/wiki/Diet-Pi-OS)  
